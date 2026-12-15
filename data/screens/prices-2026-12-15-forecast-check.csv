@@ -1,0 +1,16 @@
+date,code,name,open,high,low,close,source,note
+2026-12-11,6762,TDK,2327.5,2402.5,2327.5,2367.5,kabutan+MONEY BOX,official close
+2026-12-11,4063,Shin-Etsu,5503,5577,5446,5466,kabutan+MONEY BOX,official close
+2026-12-11,6503,Mitsubishi Electric,4650,4785,4638,4735,kabutan+MONEY BOX,official close
+2026-12-11,1605,INPEX,3388,3416,3354,3364,kabutan+MONEY BOX,official close
+2026-12-11,8306,MUFG,3089,3136,3045,3059,kabutan+MONEY BOX,official close
+2026-12-14,6762,TDK,2417.5,2521,2408.5,2463,kabutan+MONEY BOX,official close
+2026-12-14,4063,Shin-Etsu,5512,5520,5452,5456,kabutan+MONEY BOX,official close
+2026-12-14,6503,Mitsubishi Electric,4805,4874,4751,4785,kabutan+MONEY BOX,official close
+2026-12-14,1605,INPEX,3329,3331,3246,3265,kabutan+MONEY BOX,official close
+2026-12-14,8306,MUFG,3034,3069,3021,3031,kabutan+MONEY BOX,official close
+2026-12-15,6762,TDK,2451,2504.5,2435,2470,kabutan intraday table,not a confirmed close
+2026-12-15,4063,Shin-Etsu,5377,5403,5330,5379,kabutan intraday table,not a confirmed close
+2026-12-15,6503,Mitsubishi Electric,4783,4887,4759,4857,kabutan intraday table,not a confirmed close
+2026-12-15,1605,INPEX,3255,3260,3215,3236,kabutan intraday table,not a confirmed close
+2026-12-15,8306,MUFG,2988,3008,2942,2951,kabutan intraday table,not a confirmed close
